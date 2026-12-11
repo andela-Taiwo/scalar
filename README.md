@@ -41,7 +41,7 @@ scalar fmt --check config/*.yaml
 
 | Module | What it does |
 |---|---|
-| `scalar.resolve` | YAML 1.2 core-schema resolution of plain scalars, and whether a YAML 1.1 reader would resolve the same word differently |
+| `scalar.resolve` | YAML 1.2 core-schema resolution of plain scalars, and whether a word can be written unquoted and read back as the same text by YAML 1.1 and 1.2 readers alike |
 | `scalar.emit` | Writes JSON-compatible data as block YAML, quoting any string a YAML 1.1 or 1.2 reader would take for something else, and escaping anything not printable |
 
 ## Quickstart
